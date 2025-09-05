@@ -1,16 +1,88 @@
-<!DOCTYPE html> 
+<!DOCTYPE html>
 <html lang="es">
-    <head>
+<head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Momento Evaluativo I - Electiva II</title>
-    <link rel="stylesheet" href="styles.css">
-    </head>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+            color: #333;
+        }
 
-    <body>
-        <header>
-            <h1> Cloud y Modelos de Entrega</h1>
-             <nav>
+        header {
+            background-color: #0066cc;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2em;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            text-align: center;
+            margin: 10px 0;
+        }
+
+        nav ul li {
+            display: inline;
+            margin: 0 10px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+        }
+
+        nav ul li a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            padding: 20px;
+            margin: 20px;
+            background-color: white;
+            border-radius: 8px;
+        }
+
+        section h2 {
+            color: #0066cc;
+            font-size: 1.8em;
+            margin-bottom: 10px;
+        }
+
+        .modelo {
+            margin-bottom: 15px;
+        }
+
+        .modelo h3 {
+            color: #0066cc;
+            margin-bottom: 5px;
+        }
+
+        footer {
+            background-color: #0066cc;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            position: relative;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Cloud y Modelos de Entrega</h1>
+        <nav>
             <ul>
                 <li><a href="#cloud">¿Qué es Cloud?</a></li>
                 <li><a href="#iaas">IaaS</a></li>
@@ -18,63 +90,70 @@
                 <li><a href="#saas">SaaS</a></li>
             </ul>
         </nav>
-        </header>
-         <section id="cloud">
-        <h2>¿Que es Cloud ?</h2>
+    </header>
+
+    <section id="cloud">
+        <h2>¿Qué es Cloud?</h2>
         <p>
-            Podemos definir Cloud o como se traduce en español la Nube como un conjunto en el que se alojan varios servidores y generalmente los encontramos ubicados en centro de datos remotos donde alli se manipula la informacion.
+            Podemos definir Cloud o como se traduce en español la Nube como un conjunto en el que se alojan varios servidores y generalmente los encontramos ubicados en centros de datos remotos donde allí se manipula la información.
         </p>
     </section>
-           <section id="modelos">
-            <h2>Modelos de Entrega</h2>
+
+    <section id="modelos">
+        <h2>Modelos de Entrega</h2>
+        <div class="modelo" id="IaaS">
+            <h3>IaaS</h3>
+            <p>
+                En este modelo, los usuarios pueden alquilar recursos de infraestructura como servidores virtuales, almacenamiento y redes. Un ejemplo es <strong>AWS EC2</strong>.
+            </p>
+        </div>
+        <div class="modelo" id="PaaS">
+            <h3>PaaS (Plataforma como Servicio)</h3>
+            <p>
+                Aquí, los usuarios pueden desarrollar y gestionar aplicaciones sin preocuparse por la infraestructura. Un ejemplo es <strong>Google App Engine</strong>.
+            </p>
+        </div>
+        <div class="modelo" id="SaaS">
+            <h3>SaaS (Software como Servicio)</h3>
+            <p>
+                En este modelo, las aplicaciones están gestionadas en la nube. Un ejemplo es <strong>Google Drive</strong>.
+            </p>
+        </div>
+    </section>
+    <section id="modelos">
+            <h2>Modelos de Despliegue</h2>
             <div class="modelo" id="IaaS">
-                <h3>IaaS <h3>
+                <h3>Nube Publica</h3>
                 <p>
-                    En este modelo, los usuarios pueden alquilar recursos de infraestructura como servidores virtuales, almacenamiento y redes. Un ejemplo es <strong>AWS EC2</strong>, que permite crear y gestionar máquinas virtuales en la nube.
+                    En este modo de despliegue tenemos que se implementan los proovedores <strong>AWS, Zure</strong>.
                 </p>
             </div>
             <div class="modelo" id="PaaS">
-                <h3>PaaS (Plataforma como Servicio)</h3>
+                <h3>Nube Privada</h3>
                 <p>
-                    Aquí, los usuarios pueden desarrollar, ejecutar y gestionar aplicaciones sin preocuparse por la infraestructura subyacente. Un ejemplo es <strong>Google App Engine</strong>, que permite desplegar aplicaciones web sin gestionar servidores.
+                   Su infraestructura es <strong>exclusiva</strong> para una organizacion.
                 </p>
             </div>
             <div class="modelo" id="SaaS">
-                <h3>SaaS (Software como Servicio)</h3>
+                <h3>Nube Hibrida</h3>
                 <p>
-                    En este modelo, las aplicaciones están completamente gestionadas en la nube, y los usuarios solo deben acceder a ellas a través de Internet. Un ejemplo es <strong>Google Drive</strong>, donde puedes almacenar y gestionar documentos sin necesidad de instalar ningún software adicional.
+                    En este modelo de despliegue se conforma por una estructura que puede manejar un modelo publico y privado combinandolos.
+                </p>
+            </div>
+             <div class="modelo" id="SaaS">
+                <h3>Nube Comunitaria</h3>
+                <p>
+                    En este modelo de despliegue es compartida por varias organizaciones con intereses comunes. 
                 </p>
             </div>
         </section>
-         <section id="modelos">
-            <h2></h2>
-            <div class="modelo" id="IaaS">
-                <h3>IaaS <h3>
-                <p>
-                    En este modelo, los usuarios pueden alquilar recursos de infraestructura como servidores virtuales, almacenamiento y redes. Un ejemplo es <strong>AWS EC2</strong>, que permite crear y gestionar máquinas virtuales en la nube.
-                </p>
-            </div>
-            <div class="modelo" id="PaaS">
-                <h3>PaaS (Plataforma como Servicio)</h3>
-                <p>
-                    Aquí, los usuarios pueden desarrollar, ejecutar y gestionar aplicaciones sin preocuparse por la infraestructura subyacente. Un ejemplo es <strong>Google App Engine</strong>, que permite desplegar aplicaciones web sin gestionar servidores.
-                </p>
-            </div>
-            <div class="modelo" id="SaaS">
-                <h3>SaaS (Software como Servicio)</h3>
-                <p>
-                    En este modelo, las aplicaciones están completamente gestionadas en la nube, y los usuarios solo deben acceder a ellas a través de Internet. Un ejemplo es <strong>Google Drive</strong>, donde puedes almacenar y gestionar documentos sin necesidad de instalar ningún software adicional.
-                </p>
-            </div>
-        </section>
-        <section id="modelos">
-            <h2></h2>
-            <div class="modelo" id="IaaS">
-                <h3>Autores <h3>
-                <p>
-                   Victor Melo (813698) y Maicol Melo (820518).
-                </p>
-        </section>
-    </main>
-    </body>
+    <section id="autores">
+        <h2>Autores</h2>
+        <p>Victor Melo (813698) y Maicol Melo (820518).</p>
+    </section>
+
+    <footer>
+        <p>© 2025 Momento Evaluativo I - Electiva II</p>
+    </footer>
+</body>
 </html>
